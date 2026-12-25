@@ -235,6 +235,7 @@ Simulate a virtual invoice depending on the resource you plan to use.
 - [Cloudorado](https://web.archive.org/web/20250917102424/https://www.cloudorado.com/) - 💸 A comparison matrix which use ECU (Amazon's vCPU) as a CPU power measure unit. Operated by Cloudorado as a commercial cloud-comparison product.
 
 - [EC2Instances.info](https://ec2instances.info) - 💸 Easy Amazon EC2 Instance Comparison. Operated by Vantage as a free lead-gen surface for its commercial FinOps platform.
+- [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - 💸 Free browser calculator for what Stripe keeps on a charge (2.9% + 30¢ US domestic, +1.5% international cards, +1% currency conversion) and the reverse: what to charge to net an exact amount. No sign-up. Operated by the contributor of this pull request.
 
 ## Cost Forecast
 
